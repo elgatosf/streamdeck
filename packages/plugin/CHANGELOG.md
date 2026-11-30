@@ -1,5 +1,15 @@
 # Change Log
 
+## 3.0.7
+
+### Patch Changes
+
+- 4b1e25f: Fixed the `uncaughtException` handler terminating the plugin when the exception cannot be logged.
+- Updated dependencies [83bf31f]
+- Updated dependencies [4b1e25f]
+    - @elgato/utils@0.7.1
+    - @streamdeck/core@0.1.1
+
 ## 3.0.6
 
 ### Patch Changes

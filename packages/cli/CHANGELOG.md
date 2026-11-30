@@ -1,5 +1,11 @@
 # Change Log
 
+## 1.10.6
+
+### Patch Changes
+
+- e6f27ce: Added an `AGENTS.md` to the template created with `streamdeck create` to assist with accessing documentation included in the `@elgato/streamdeck` and `@elgato/cli` packages.
+
 ## 1.10.5
 
 ### Patch Changes

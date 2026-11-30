@@ -1,5 +1,12 @@
 # Change Log
 
+## 0.7.1
+
+### Patch Changes
+
+- 83bf31f: **Dependencies:** Updated `zod` version.
+- 4b1e25f: Fixed `FileTarget` throwing when a log entry cannot be written, for example because the disk is full or the log file is read-only; the entry is now dropped, and the number of dropped entries is written to the log file once writing succeeds again.
+
 ## 0.7.0
 
 ### Minor Changes
