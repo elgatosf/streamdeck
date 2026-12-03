@@ -68,35 +68,24 @@ describe.each(["7.1" as const, "7.2" as const, "7.3" as const, "7.4" as const, "
 
 	describe("Nodejs.Version", () => {
 		/**
-		 * Asserts Nodejs.Version can be 20.
-		 */
-		it("can be 20", () => {
-			const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs!.Version = "20"));
-			expect(errors).toHaveLength(0);
-		});
-
-		/**
 		 * Asserts Nodejs.Version can be X.
 		 */
-		test.each(["24", "26"])("can be $0", (nodejsVersion: any) => {
+		test.each(["24", "26"])("can be %s", (nodejsVersion: any) => {
 			const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs!.Version = nodejsVersion));
 			expect(errors).toHaveLength(0);
 		});
 
 		/**
-		 * Asserts Node.js version cannot be 21.
+		 * Asserts Nodejs.Version cannot be X.
 		 */
-		it("cannot be 21", () => {
-			const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => {
-				// @ts-expect-error Check invalid value
-				m.Nodejs!.Version = "21";
-			});
+		test.each(["20", "21"])("cannot be %s", (nodejsVersion: any) => {
+			const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs!.Version = nodejsVersion));
 
 			expect(errors).toHaveError({
 				keyword: "enum",
 				instancePath: "/Nodejs/Version",
 				params: {
-					allowedValues: ["20", "24", "26"],
+					allowedValues: ["24", "26"],
 				},
 			});
 		});

@@ -84,7 +84,7 @@
         }
     ],
     "Nodejs": {
-        "Version": "20",
+        "Version": "24",
         "Debug": "enabled"
     },
     "UUID": "com.elgato.layouts"
