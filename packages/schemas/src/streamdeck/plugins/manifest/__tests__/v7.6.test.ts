@@ -46,4 +46,29 @@ describe.each(["7.6" as const])("v%s", (version) => {
 			});
 		});
 	});
+
+	describe("Nodejs.Version", () => {
+		/**
+		 * Asserts Nodejs.Version can be X.
+		 */
+		test.each(["24", "26"])("can be %s", (nodejsVersion: any) => {
+			const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs!.Version = nodejsVersion));
+			expect(errors).toHaveLength(0);
+		});
+
+		/**
+		 * Asserts Nodejs.Version cannot be X.
+		 */
+		test.each(["20", "21"])("cannot be %s", (nodejsVersion: any) => {
+			const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs!.Version = nodejsVersion));
+
+			expect(errors).toHaveError({
+				keyword: "enum",
+				instancePath: "/Nodejs/Version",
+				params: {
+					allowedValues: ["24", "26"],
+				},
+			});
+		});
+	});
 });

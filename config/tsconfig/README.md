@@ -42,7 +42,6 @@ These factors are available in the following combinations:
 | ------------ | ----- | -------- | ----- | -------------- |
 | `dom`        | ✅    | ✅       | ✅    | ✅             |
 | `isomorphic` | ❌    | ✅       | ✅    | ✅             |
-| `node20`     | ✅    | ✅       | ✅    | ✅             |
 | `node24`     | ✅    | ✅       | ✅    | ✅             |
 | `node26`     | ✅    | ✅       | ✅    | ✅             |
 
@@ -72,23 +71,6 @@ pnpm add -D @types/node@^24
     "extends": "@elgato/tsconfig/isomorphic/bundle", // When using a bundler
     "extends": "@elgato/tsconfig/isomorphic/lib", // For a library
     "extends": "@elgato/tsconfig/isomorphic/monorepo/lib", // For a library in a monorepo
-}
-```
-
-<h3 id="node20">Node.js 20</h3>
-
-Your code runs in a Node.js 20 or higher environment:
-
-```sh
-pnpm add -D @types/node@^20
-```
-
-```jsonc
-{
-    "extends": "@elgato/tsconfig/node20/app", // For an app
-    "extends": "@elgato/tsconfig/node20/bundle", // When using a bundler
-    "extends": "@elgato/tsconfig/node20/lib", // For a library
-    "extends": "@elgato/tsconfig/node20/monorepo/lib", // For a library in a monorepo
 }
 ```
 
@@ -135,20 +117,18 @@ Each configuration provides access to different libraries based on the environme
 ### Environments
 
 - `dom` — code with access to a DOM, such as browsers.
-- `node20`, `node24`, `node26` — code with access to Node.js.
+- `node24`, `node26` — code with access to Node.js.
 - `isomorphic` — code intended for DOM and Node.js environments.
 
 |              | `lib`                                        | `target` | `types` |
 | ------------ | -------------------------------------------- | -------- | ------- |
 | `dom`        | `es2022`, `dom`, `dom.iterable`              | `es2022` | -       |
 | `isomorphic` | `es2022`                                     | `es2022` | `node`  |
-| `node20`     | See [`@tsconfig/node20`][node20]             | `es2022` | `node`  |
 | `node24`     | See [`@tsconfig/node24`][node24]             | `es2024` | `node`  |
 | `node26`     | See [`@tsconfig/node26`][node26]<sup>1</sup> | `es2025` | `node`  |
 
 <sup>1</sup> Requires TypeScript 6.0 or higher for `ESNext.Temporal`.
 
-[node20]: https://www.npmjs.com/package/@tsconfig/node20
 [node24]: https://www.npmjs.com/package/@tsconfig/node24
 [node26]: https://www.npmjs.com/package/@tsconfig/node26
 
@@ -197,9 +177,6 @@ Applies to:
 - `@elgato/tsconfig/dom/monorepo/lib`
 - `@elgato/tsconfig/isomorphic/lib`
 - `@elgato/tsconfig/isomorphic/monorepo/lib`
-- `@elgato/tsconfig/node20/app`
-- `@elgato/tsconfig/node20/lib`
-- `@elgato/tsconfig/node20/monorepo/lib`
 - `@elgato/tsconfig/node24/app`
 - `@elgato/tsconfig/node24/lib`
 - `@elgato/tsconfig/node24/monorepo/lib`
@@ -239,7 +216,6 @@ When developing in a monorepo, the `.tsbuildinfo` file is saved to `dist/tsconfi
 
 - `@elgato/tsconfig/dom/monorepo/lib`
 - `@elgato/tsconfig/isomorphic/monorepo/lib`
-- `@elgato/tsconfig/node20/monorepo/lib`
 - `@elgato/tsconfig/node24/monorepo/lib`
 - `@elgato/tsconfig/node26/monorepo/lib`
 

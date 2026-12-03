@@ -11,8 +11,8 @@
     },
     "devDependencies": {
         "@elgato/cli": "^1.10.6",
-        "@tsconfig/node20": "^20.1.2",
-        "@types/node": "^20.19.0",
+        "@tsconfig/node24": "^24.0.6",
+        "@types/node": "^24.12.0",
         "rolldown": "^1.0.0-rc.6",
         "typescript": "^5.2.2"
     },
