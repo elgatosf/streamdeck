@@ -51,28 +51,31 @@ describe.each(["7.0" as const])("v%s", (version) => {
 		const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs = undefined));
 		expect(errors).toHaveLength(0);
 	});
+});
 
-	describe("Nodejs.Version", () => {
-		/**
-		 * Asserts Nodejs.Version can be 20.
-		 */
-		it("can be 20", () => {
-			const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs!.Version = "20"));
-			expect(errors).toHaveLength(0);
-		});
+/**
+ * Node.js 20 is only supported up to, and including, Stream Deck 7.0.
+ */
+describe.each(["6.4", "6.5", "6.6", "6.7", "6.8", "6.9", "7.0"])("v%s Nodejs.Version", (version) => {
+	/**
+	 * Asserts Nodejs.Version can be 20.
+	 */
+	it("can be 20", () => {
+		const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs!.Version = "20"));
+		expect(errors).toHaveLength(0);
+	});
 
-		/**
-		 * Asserts Nodejs.Version cannot be X.
-		 */
-		test.each(["24", "26"])("cannot be $0", (nodejsVersion: any) => {
-			const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs!.Version = nodejsVersion));
-			expect(errors).toHaveError({
-				keyword: "const",
-				instancePath: "/Nodejs/Version",
-				params: {
-					allowedValue: "20",
-				},
-			});
+	/**
+	 * Asserts Nodejs.Version cannot be X.
+	 */
+	test.each(["24", "26"])("cannot be %s", (nodejsVersion: any) => {
+		const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs!.Version = nodejsVersion));
+		expect(errors).toHaveError({
+			keyword: "const",
+			instancePath: "/Nodejs/Version",
+			params: {
+				allowedValue: "20",
+			},
 		});
 	});
 });
