@@ -1,5 +1,13 @@
 # Change Log
 
+## 3.0.8
+
+### Patch Changes
+
+- f4e012a: Removed Node.js 20 from the SDK documentation for Stream Deck 7.1 onwards.
+- @streamdeck/core@0.1.2
+    - @elgato/utils@0.7.1
+
 ## 3.0.7
 
 ### Patch Changes

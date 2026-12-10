@@ -1,6 +1,6 @@
 {
     "name": "@elgato/cli",
-    "version": "1.10.6",
+    "version": "1.10.7",
     "description": "Stream Deck CLI tool for building with Stream Deck.",
     "keywords": [
         "cli",

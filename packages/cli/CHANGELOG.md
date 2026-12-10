@@ -1,5 +1,13 @@
 # Change Log
 
+## 1.10.7
+
+### Patch Changes
+
+- f4e012a: Updated the plugin template to use `@tsconfig/node24`.
+- Updated dependencies [f4e012a]
+    - @elgato/schemas@0.7.0
+
 ## 1.10.6
 
 ### Patch Changes

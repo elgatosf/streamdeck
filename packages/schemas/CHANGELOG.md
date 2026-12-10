@@ -1,5 +1,11 @@
 # Change Log
 
+## 0.7.0
+
+### Minor Changes
+
+- f4e012a: Removed Node.js 20 from the supported `Nodejs.Version` values of plugin manifests targeting Stream Deck 7.1 onwards.
+
 ## 0.6.0
 
 ### Minor Changes
