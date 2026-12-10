@@ -58,7 +58,7 @@
         }
     ],
     "Nodejs": {
-        "Version": "20",
+        "Version": "24",
         "Debug": "--inspect=127.0.0.1:12311"
     },
     "UUID": "com.elgato.lightsout",

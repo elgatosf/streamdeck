@@ -1,5 +1,5 @@
 {
-    "extends": "@elgato/tsconfig/node20/bundle",
+    "extends": "@elgato/tsconfig/node24/bundle",
     "compilerOptions": {
         "customConditions": ["node"],
         "resolveJsonModule": true,
