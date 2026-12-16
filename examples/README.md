@@ -48,7 +48,7 @@ pnpm watch
 To build the sample once, without watching for changes, run `pnpm build`.
 
 > [!NOTE]
-> When working within this repository, run `pnpm install` and `pnpm build` from the repository root instead; samples will then use the local Stream Deck SDK packages.
+> When working within this repository, run `pnpm install` and `pnpm build` from the repository root instead. pnpm links the samples to local workspace packages when the local versions satisfy the samples' dependency ranges.
 
 For more information on building plugins, please consult our [documentation](https://docs.elgato.com/streamdeck/sdk/introduction/getting-started)
 
