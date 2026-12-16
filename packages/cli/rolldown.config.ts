@@ -21,6 +21,7 @@ export default defineConfig({
 		file: "bin/streamdeck.mjs",
 		sourcemap: isWatching,
 		minify: !isWatching,
+		codeSplitting: false,
 	},
 	platform: "node",
 	resolve: {
