@@ -42,8 +42,8 @@
     "devDependencies": {
         "@elgato/eslint-config": "^0.3.2",
         "@elgato/tsconfig": "workspace:^",
-        "@types/node": "^22.15.19",
-        "eslint": "^9.39.4",
-        "typescript": "^5.8.3"
+        "@types/node": "^22.20.7",
+        "eslint": "^9.39.5",
+        "typescript": "^5.9.3"
     }
 }
