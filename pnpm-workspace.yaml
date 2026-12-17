@@ -1,7 +1,7 @@
 packages:
-  - "config/*"
-  - "examples/*"
-  - "packages/*"
+  - config/*
+  - examples/*
+  - packages/*
 
 # Link dependencies to local workspace packages when their version satisfies the range,
 # allowing examples to declare real versions (for standalone use) whilst resolving locally.
@@ -14,3 +14,21 @@ minimumReleaseAge: 10080 # 1 week
 minimumReleaseAgeExclude:
   - "@elgato/*"
   - "@streamdeck/*"
+
+overrides:
+  "@vitest/mocker@>=2.1.0 <4.1.11": ">=4.1.11"
+  "@vitest/mocker@>=2.1.0-beta.7 <4.1.12": ">=4.1.12"
+  esbuild@>=0.27.3 <0.28.1: ">=0.28.1"
+  glob@<=14.0.5: ">=14.0.6"
+  glob@>=9.0.0 <13.0.7: ">=13.0.7"
+  minimatch@>=7.0.0 <11.0.1: ">=11.0.1"
+  minimatch@>=7.4.0 <=11.0.7: ">=11.0.8"
+  serialize-javascript@<7.1.3: ">=7.1.3"
+  serialize-javascript@<=7.0.2: ">=7.0.3"
+  serialize-javascript@>=5.0.0 <7.0.5: ">=7.0.5"
+  sharp@<0.35.0: ">=0.35.0"
+  sharp@<0.35.4: ">=0.35.4"
+  sharp@<0.35.5: ">=0.35.5"
+  tinypool@<2.1.2: ">=2.1.2"
+  tinypool@<=2.1.0: ">=2.1.1"
+  vitest@>=2.1.0 <4.1.11: ">=4.1.11"

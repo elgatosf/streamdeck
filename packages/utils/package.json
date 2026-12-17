@@ -62,9 +62,9 @@
         "@elgato/eslint-config": "^0.3.2",
         "@elgato/tsconfig": "workspace:^",
         "@types/node": "^22.20.7",
-        "@vitest/coverage-v8": "^3.2.7",
+        "@vitest/coverage-v8": "^5.1.2",
         "eslint": "^9.39.5",
         "typescript": "^5.9.3",
-        "vitest": "^3.2.7"
+        "vitest": "^5.1.2"
     }
 }

@@ -55,14 +55,14 @@ export const manifest: Manifest = {
 /**
  * Mocked `getSDKVersion`.
  */
-export const getSDKVersion = vi.fn().mockReturnValue(3);
+export const getSDKVersion = vi.fn(() => 3);
 
 /**
  * Mocked {@link __getSoftwareMinimumVersion}.
  */
-export const getSoftwareMinimumVersion = vi.fn().mockReturnValue(new Version(manifest.Software.MinimumVersion));
+export const getSoftwareMinimumVersion = vi.fn(() => new Version(manifest.Software.MinimumVersion));
 
 /**
  * Mocked {@link __getManifest}.
  */
-export const getManifest = vi.fn().mockReturnValue(manifest);
+export const getManifest = vi.fn(() => manifest);
