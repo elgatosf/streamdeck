@@ -545,8 +545,8 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(@types/node@24.19.4)(@vitest/coverage-v8@5.1.2)(vite@7.3.8(@types/node@24.19.4)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       vitest-websocket-mock:
-        specifier: ^0.5.0
-        version: 0.5.0(vitest@5.1.2)
+        specifier: ^0.8.0
+        version: 0.8.0(vitest@5.1.2)
 
   packages/schemas:
     devDependencies:
@@ -2478,14 +2478,8 @@ packages:
       vite:
         optional: true
 
-  '@vitest/pretty-format@3.2.7':
-    resolution: {integrity: sha512-KUHlwqVu0sRlhCdyPdQ/wBoTfRahjUky1MubOmYw9fWfIZy1gNoHpuaaQBPAaMaVYdQYHJLurzj8ECCj5OwTqA==}
-
   '@vitest/spy@5.1.2':
     resolution: {integrity: sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA==}
-
-  '@vitest/utils@3.2.7':
-    resolution: {integrity: sha512-x6BDOd7dyo3PFLY3I9/HJ25X/6OurhGXk2/B9gOZNPF7XDVjeBK4k01lQE5uvDpbuheErh91qYuE1E2OEjK3Rw==}
 
   '@zip.js/zip.js@2.25.1':
     resolution: {integrity: sha512-/ZRBU5LNmnmj/4SGnvSmYe5UMavqeOg4MvfoMhAr0CRQGpRITwOJ8QD+9ppCIEkuzXJVDz0pIc8ZHCXoKCio1Q==}
@@ -3101,9 +3095,6 @@ packages:
   longest-streak@3.1.0:
     resolution: {integrity: sha512-9Ri+o0JYgehTaVBBDoMqIl8GXtbWg711O3srftcHhZ0dqnETqLaoIK0x17fUw9rFSlK/0NlsKe0Ahhyl5pXE2g==}
 
-  loupe@3.2.1:
-    resolution: {integrity: sha512-CdzqowRJCeLU72bHvWqwRBBlLcMEtIvGrlvef74kMnV2AolS9Y8xUv1I0U/MNAWMhBlKIoyuEgoJ0t/bbwHbLQ==}
-
   lru-cache@11.5.4:
     resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
     engines: {node: 20 || >=22}
@@ -3657,10 +3648,6 @@ packages:
     resolution: {integrity: sha512-jBrmx4lYmaC9k/mgPbylxs7kBUxHtD8256up+HjLaDFfXScKJQyil+SWXSvhAtT7XHo+yTVlpB81PGmHP8oLSQ==}
     engines: {node: ^20.0.0 || >=22.0.0}
 
-  tinyrainbow@2.0.0:
-    resolution: {integrity: sha512-op4nsTR47R6p0vMUUoYl/a+ljLFVtlfaXkLQmqfLR1qHma1h/ysYk4hEXZ880bf2CYgTskvTa/e196Vd5dDQXw==}
-    engines: {node: '>=14.0.0'}
-
   tinyrainbow@3.2.1:
     resolution: {integrity: sha512-r3yUlyWK2Y942xGPwo7OOb0Qsb6/XtFfcyZxbCbvHjhg5BsyjbWwaWIrubnOprzT22aJQo5JgC4ChRlg6AscgA==}
     engines: {node: '>=14.0.0'}
@@ -3831,10 +3818,10 @@ packages:
       yaml:
         optional: true
 
-  vitest-websocket-mock@0.5.0:
-    resolution: {integrity: sha512-vzBWeuF/kD/OCOFzB7WAclb7PxfI105qPkZtdOkPMwZdilBskQjJL4l319JtPtmeovDU7ZVhO3hTfGPjM4txQQ==}
+  vitest-websocket-mock@0.8.0:
+    resolution: {integrity: sha512-HYPmK7bNfEpbyRh6mg72XpHKzyxcfa7kUCSi7HrTy7K0WvqClLZstTHbwzBb9XpshOy+B8ElH+M0a9A/qnD4fA==}
     peerDependencies:
-      vitest: '>=4.1.11'
+      vitest: '>=5 <6'
 
   vitest@5.1.2:
     resolution: {integrity: sha512-VIa2wXV208WraXUbzH+dQUrGcFpPuaiRA8HlhXS8R6/sy9cynw6OMqGj8fmAlH1hot7huTCtWUE14+FdXU3eLw==}
@@ -5331,17 +5318,7 @@ snapshots:
     optionalDependencies:
       vite: 7.3.8(@types/node@24.19.4)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@vitest/pretty-format@3.2.7':
-    dependencies:
-      tinyrainbow: 2.0.0
-
   '@vitest/spy@5.1.2': {}
-
-  '@vitest/utils@3.2.7':
-    dependencies:
-      '@vitest/pretty-format': 3.2.7
-      loupe: 3.2.1
-      tinyrainbow: 2.0.0
 
   '@zip.js/zip.js@2.25.1': {}
 
@@ -5918,8 +5895,6 @@ snapshots:
   loglevel@1.9.2: {}
 
   longest-streak@3.1.0: {}
-
-  loupe@3.2.1: {}
 
   lru-cache@11.5.4: {}
 
@@ -6751,8 +6726,6 @@ snapshots:
 
   tinypool@2.2.0: {}
 
-  tinyrainbow@2.0.0: {}
-
   tinyrainbow@3.2.1: {}
 
   to-regex-range@5.0.1:
@@ -6961,9 +6934,8 @@ snapshots:
       tsx: 4.23.15
       yaml: 2.9.1
 
-  vitest-websocket-mock@0.5.0(vitest@5.1.2):
+  vitest-websocket-mock@0.8.0(vitest@5.1.2):
     dependencies:
-      '@vitest/utils': 3.2.7
       mock-socket: 9.3.1
       vitest: 5.1.2(@types/node@24.19.4)(@vitest/coverage-v8@5.1.2)(vite@7.3.8(@types/node@24.19.4)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
