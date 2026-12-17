@@ -55,7 +55,7 @@
         "@elgato/eslint-config": "^0.3.2",
         "@elgato/tsconfig": "workspace:^",
         "@types/mdast": "^4.0.4",
-        "@types/node": "^24.19.4",
+        "@types/node": "^24.19.5",
         "@types/unist": "^3.0.3",
         "@vitest/coverage-v8": "^5.1.2",
         "eslint": "^9.39.5",

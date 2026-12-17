@@ -12,7 +12,7 @@
     "devDependencies": {
         "@elgato/cli": "^1.10.7",
         "@tsconfig/node24": "^24.0.6",
-        "@types/node": "^24.19.4",
+        "@types/node": "^24.19.5",
         "rolldown": "^1.4.0",
         "typescript": "^5.9.3"
     },

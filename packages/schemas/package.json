@@ -115,7 +115,7 @@
         "@swc-node/register": "^1.12.1",
         "@swc/core": "^1.16.30",
         "@types/lodash": "^4.17.28",
-        "@types/node": "^22.20.7",
+        "@types/node": "^24.19.5",
         "@vitest/coverage-v8": "^5.1.2",
         "ajv": "^8.20.0",
         "eslint": "^9.39.5",

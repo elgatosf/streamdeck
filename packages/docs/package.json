@@ -15,7 +15,7 @@
         "@elgato/streamdeck": "workspace:^",
         "@elgato/tsconfig": "workspace:^",
         "@elgato/utils": "workspace:^",
-        "@types/node": "^24.19.4",
+        "@types/node": "^24.19.5",
         "eslint": "^9.39.5",
         "typescript": "^5.9.3",
         "zod": "^4.6.7"

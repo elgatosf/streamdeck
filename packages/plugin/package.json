@@ -50,7 +50,7 @@
     "devDependencies": {
         "@elgato/eslint-config": "^0.3.2",
         "@elgato/tsconfig": "workspace:^",
-        "@types/node": "^24.19.4",
+        "@types/node": "^24.19.5",
         "@types/ws": "^8.18.2",
         "@vitest/coverage-v8": "^5.1.2",
         "eslint": "^9.39.5",
