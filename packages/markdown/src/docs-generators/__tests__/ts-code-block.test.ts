@@ -7,9 +7,7 @@ describe("tsCodeBlock", () => {
 	 * Asserts complete declarations are formatted with the Markdown indentation from the shared oxfmt configuration.
 	 */
 	test("formats declarations", async () => {
-		await expect(
-			tsCodeBlock("export type Example={\nreadonly field :{value:string;flag?:boolean};\n}"),
-		).resolves.toBe(
+		await expect(tsCodeBlock("export type Example={\nreadonly field :{value:string;flag?:boolean};\n}")).resolves.toBe(
 			"```typescript\nexport type Example = {\n    readonly field: { value: string; flag?: boolean };\n};\n```",
 		);
 	});
