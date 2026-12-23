@@ -1,5 +1,14 @@
 # Change Log
 
+## 3.0.9
+
+### Patch Changes
+
+- 28e4b35: Updated dependencies.
+- Updated dependencies [28e4b35]
+    - @elgato/utils@0.7.2
+    - @streamdeck/core@0.1.3
+
 ## 3.0.8
 
 ### Patch Changes

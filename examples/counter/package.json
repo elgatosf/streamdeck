@@ -7,10 +7,10 @@
         "watch": "rolldown -c rolldown.config.ts -w"
     },
     "dependencies": {
-        "@elgato/streamdeck": "^3.0.8"
+        "@elgato/streamdeck": "^3.0.9"
     },
     "devDependencies": {
-        "@elgato/cli": "^1.10.7",
+        "@elgato/cli": "^1.10.8",
         "@tsconfig/node24": "^24.0.6",
         "@types/node": "^24.19.5",
         "rolldown": "^1.4.0",

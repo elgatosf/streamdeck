@@ -1,5 +1,11 @@
 # Change Log
 
+## 0.7.1
+
+### Patch Changes
+
+- 28e4b35: Updated dependencies.
+
 ## 0.7.0
 
 ### Minor Changes

@@ -1,5 +1,14 @@
 # @streamdeck/core
 
+## 0.1.3
+
+### Patch Changes
+
+- 28e4b35: Updated dependencies.
+- Updated dependencies [28e4b35]
+    - @elgato/schemas@0.7.1
+    - @elgato/utils@0.7.2
+
 ## 0.1.2
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # Change Log
 
+## 1.10.8
+
+### Patch Changes
+
+- 28e4b35: Updated dependencies.
+- Updated dependencies [28e4b35]
+    - @elgato/schemas@0.7.1
+
 ## 1.10.7
 
 ### Patch Changes
