@@ -64,10 +64,6 @@ describe("I18nProvider", () => {
 		expect(listener).toHaveBeenCalledExactlyOnceWith<[Languages]>("de");
 	});
 
-	describe("language changing", () => {
-		it("emits event", () => {});
-	});
-
 	describe("translating", () => {
 		const localeProvider = vi.fn().mockImplementation((language: Languages) => {
 			switch (language) {
