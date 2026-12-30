@@ -138,11 +138,12 @@ type JsonSchemaBaseError<TKeyword, TParams> = {
 };
 
 declare module "vitest" {
-	interface Matchers<T> {
+	// eslint-disable-next-line @typescript-eslint/no-unused-vars -- Match Vitest's generic declaration.
+	interface Matchers<R extends Promise<void> | void = Promise<void> | void, T = unknown> {
 		/**
-		 * Asserts the collection of errors includes a specify error.
+		 * Asserts the collection of errors includes the specified error.
 		 * @param expected Expected error.
 		 */
-		toHaveError(expected: JsonSchemaError): T;
+		toHaveError(expected: JsonSchemaError): R;
 	}
 }

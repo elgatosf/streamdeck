@@ -41,6 +41,9 @@ jobs:
       - name: "🏗️ Build"
         run: pnpm turbo run build $DOCS
 
+      - name: "🔎 Type-check"
+        run: pnpm turbo run typecheck $DOCS
+
       - name: "🖌️ Lint"
         run: pnpm turbo run lint $DOCS
 
@@ -80,6 +83,9 @@ jobs:
 
       - name: "🏗️ Build"
         run: pnpm turbo run build $EXCLUDE_DOCS
+
+      - name: "🔎 Type-check"
+        run: pnpm turbo run typecheck $EXCLUDE_DOCS
 
       - name: "🖌️ Lint"
         run: pnpm turbo run lint $EXCLUDE_DOCS

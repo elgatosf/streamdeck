@@ -61,7 +61,9 @@ describe.each(["6.4", "6.5", "6.6", "6.7", "6.8", "6.9", "7.0"])("v%s Nodejs.Ver
 	 * Asserts Nodejs.Version can be 20.
 	 */
 	it("can be 20", () => {
-		const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => (m.Nodejs!.Version = "20"));
+		const errors = validateStreamDeckPluginManifest(`v${version}.json`, (m) => {
+			expect(m.Nodejs?.Version).toBe("20");
+		});
 		expect(errors).toHaveLength(0);
 	});
 

@@ -32,7 +32,7 @@
         "build": "tsc --project tsconfig.build.json",
         "dev": "tsc --project tsconfig.build.json --watch",
         "lint": "eslint --max-warnings 0",
-        "type:check": "tsc",
+        "typecheck": "tsc --noEmit",
         "prepack": "cp ../../LICENSE ."
     },
     "dependencies": {

@@ -37,8 +37,8 @@
         "lint": "eslint --max-warnings 0",
         "test": "vitest run",
         "test:coverage": "vitest run --coverage",
-        "test:watch": "vitest --typecheck",
-        "type:check": "tsc",
+        "test:watch": "vitest",
+        "typecheck": "tsc --noEmit",
         "prepack": "cp ../../LICENSE ."
     },
     "dependencies": {

@@ -9,7 +9,8 @@
         "lint": "turbo run lint",
         "test": "turbo run test",
         "test:coverage": "turbo run test:coverage",
-        "test:watch": "turbo run test:watch"
+        "test:watch": "turbo run test:watch",
+        "typecheck": "turbo run typecheck"
     },
     "devDependencies": {
         "@changesets/cli": "^3.1.0",
