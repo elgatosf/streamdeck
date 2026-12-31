@@ -7,7 +7,7 @@
         "build": "node src/index.ts build",
         "check": "node src/index.ts check",
         "lint": "eslint --max-warnings 0",
-        "type:check": "tsc"
+        "typecheck": "tsc --noEmit"
     },
     "devDependencies": {
         "@elgato/eslint-config": "^0.3.2",

@@ -49,10 +49,10 @@
         "dev": "tsc --project tsconfig.build.json --watch",
         "lint": "eslint --max-warnings 0",
         "preversion": "npm run build && npm test && npm run lint",
-        "test": "vitest run --typecheck",
+        "test": "vitest run",
         "test:coverage": "vitest run --coverage",
-        "test:watch": "vitest --typecheck",
-        "type:check": "tsc",
+        "test:watch": "vitest",
+        "typecheck": "tsc --noEmit",
         "prepack": "cp ../../LICENSE ."
     },
     "dependencies": {

@@ -82,7 +82,7 @@ We welcome contributions that leverage AI tools as assistants in the development
 
 ## Testing
 
-We use [Vitest](https://vitest.dev/) for testing. Please ensure all tests pass before submitting your changes.
+We use [Vitest](https://vitest.dev/) for testing. Run `pnpm typecheck` to check package source and test files without emitting JavaScript, and ensure all tests pass before submitting your changes.
 
 ### Running Tests
 

@@ -51,6 +51,7 @@
         "lint": "eslint . --ext .ts --max-warnings 0",
         "test": "wireit",
         "test:watch": "wireit",
+        "typecheck": "tsc --noEmit",
         "prepack": "cp ../../LICENSE ."
     },
     "wireit": {
@@ -90,7 +91,7 @@
             }
         },
         "test": {
-            "command": "vitest run --typecheck",
+            "command": "vitest run",
             "files": [
                 "src/**/__tests__/**",
                 "tests/**",

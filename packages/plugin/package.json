@@ -37,9 +37,10 @@
         "build": "rm -rf ./dist && tsc -p tsconfig.build.json",
         "dev": "rm -rf ./dist && tsc -p tsconfig.build.json -w",
         "lint": "eslint --max-warnings 0",
-        "test": "vitest --run --typecheck --reporter verbose",
+        "test": "vitest --run --reporter verbose",
         "test:coverage": "vitest run --coverage",
-        "test:watch": "vitest --typecheck",
+        "test:watch": "vitest",
+        "typecheck": "tsc --noEmit",
         "prepack": "cp ../../README.md . && cp ../../LICENSE . && pnpm --filter @elgato/docs run build sdk"
     },
     "dependencies": {
